@@ -1,0 +1,2 @@
+P3 a primit de la P2: Salut din P1! (redirectionat de P2)
+P3 a trimis catre P1: Salut din P1! (redirectionat de P2) (trimis inapoi de P3)
